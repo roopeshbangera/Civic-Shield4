@@ -1,0 +1,205 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Civic Shield – Officer Panel</title>
+
+<link rel="stylesheet" href="../styles/officer.css">
+
+</head>
+
+<body>
+
+<!-- NAVBAR -->
+
+<nav class="navbar">
+
+<div class="nav-left">
+<img src="../public/images/logo.png" class="logo">
+<span class="brand-text">CIVIC SHIELD</span>
+<span class="live-indicator">● ONLINE</span>
+</div>
+
+<div class="nav-right">
+
+<a href="admin.html">Dashboard</a>
+<a href="admin.html">Admin</a>
+<a href="officer.html" class="active">Officer</a>
+s
+</div>
+
+</nav>
+
+
+<!-- PAGE HEADER -->
+
+<section class="page-header">
+
+<h1>Officer Control Panel</h1>
+<p>Citizen Verification • Welfare Management • Fraud Monitoring</p>
+
+</section>
+
+
+
+<!-- CITIZEN VERIFICATION -->
+
+<div class="panel-box">
+
+<h3>Citizen Verification</h3>
+
+<input type="text" placeholder="Search Aadhaar / Voter ID" class="search-input">
+
+<div class="verify-card">
+
+<div class="verify-info">
+<p><b>Name:</b> Ramesh Kumar</p>
+<p><b>Aadhaar:</b> XXXX XXXX 2345</p>
+<p><b>Status:</b> Pending</p>
+</div>
+
+<div class="btn-group">
+<button class="approve-btn">Approve</button>
+<button class="reject-btn">Reject</button>
+</div>
+
+</div>
+
+</div>
+
+
+
+<!-- WELFARE REQUESTS -->
+
+<div class="panel-box">
+
+<h3>Welfare Requests</h3>
+
+<table>
+
+<thead>
+<tr>
+<th>Citizen</th>
+<th>Scheme</th>
+<th>Status</th>
+<th>Action</th>
+</tr>
+</thead>
+
+<tbody>
+
+<tr>
+<td>Lakshmi</td>
+<td>Food Scheme</td>
+<td class="pending">Pending</td>
+<td>
+<button class="approve-btn">Approve</button>
+<button class="reject-btn">Reject</button>
+</td>
+</tr>
+
+<tr>
+<td>Ramesh</td>
+<td>Pension</td>
+<td class="pending">Pending</td>
+<td>
+<button class="approve-btn">Approve</button>
+<button class="reject-btn">Reject</button>
+</td>
+</tr>
+
+</tbody>
+
+</table>
+
+</div>
+
+
+
+<!-- FRAUD ALERTS -->
+
+<div class="panel-box">
+
+<h3>Fraud Alerts</h3>
+
+<ul class="fraud-list">
+
+<li>Duplicate Aadhaar detected</li>
+<li>Multiple voting attempts</li>
+<li>Fake welfare claim</li>
+
+</ul>
+
+</div>
+
+
+
+<!-- STAFF MANAGEMENT -->
+
+<div class="panel-box">
+
+<h3>Field Staff</h3>
+
+<table>
+
+<thead>
+<tr>
+<th>Staff ID</th>
+<th>Name</th>
+<th>Task</th>
+<th>Status</th>
+</tr>
+</thead>
+
+<tbody>
+
+<tr>
+<td>ST101</td>
+<td>Ravi</td>
+<td>Citizen Verification</td>
+<td class="active-status">Active</td>
+</tr>
+
+<tr>
+<td>ST102</td>
+<td>Meena</td>
+<td>Welfare Survey</td>
+<td class="active-status">Active</td>
+</tr>
+
+</tbody>
+
+</table>
+
+</div>
+
+
+
+<!-- ACTIVITY LOG -->
+
+<div class="panel-box">
+
+<h3>Activity Log</h3>
+
+<ul class="timeline">
+
+<li>10:20 AM – Welfare approved for Citizen ID 2345</li>
+<li>10:45 AM – Voter verified at Booth 12</li>
+<li>11:10 AM – Fraud alert investigated</li>
+
+</ul>
+
+</div>
+
+
+<footer>
+
+© 2026 Government of India | Civic Shield Officer System
+
+</footer>
+
+</body>
+</html>

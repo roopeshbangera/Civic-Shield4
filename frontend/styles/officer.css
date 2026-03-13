@@ -1,0 +1,234 @@
+body{
+    background:#0a0a0a;
+    color:white;
+    font-family:Arial, Helvetica, sans-serif;
+    margin:0;
+    }
+    
+    /* NAVBAR */
+    
+    .navbar{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:15px 40px;
+    background:#111;
+    box-shadow:0 4px 12px rgba(0,0,0,.6);
+    }
+    
+    .logo{
+    width:40px;
+    border-radius:20px;
+    }
+    
+    .nav-left{
+    display:flex;
+    align-items:center;
+    gap:12px;
+    }
+    
+    .brand-text{
+    font-weight:700;
+    letter-spacing:1px;
+    }
+    
+    .live-indicator{
+    color:#2ecc71;
+    font-size:12px;
+    }
+    
+    .nav-right a{
+    margin-left:25px;
+    text-decoration:none;
+    color:white;
+    font-weight:600;
+    }
+    
+    .nav-right a.active{
+    color:#ff9933;
+    border-bottom:2px solid #ff9933;
+    padding-bottom:4px;
+    }
+    
+    .logout-btn{
+    background:#ff9933;
+    color:black;
+    padding:6px 18px;
+    border-radius:20px;
+    font-weight:600;
+    }
+    
+    
+    /* HEADER */
+    
+    .page-header{
+    text-align:center;
+    margin:40px 0;
+    }
+    
+    .page-header h1{
+    font-size:32px;
+    margin-bottom:8px;
+    }
+    
+    .page-header p{
+    color:#aaa;
+    }
+    
+    
+    /* PANELS */
+    
+    .panel-box{
+    background:#161616;
+    margin:30px auto;
+    width:90%;
+    padding:25px;
+    border-radius:12px;
+    box-shadow:0 8px 25px rgba(0,0,0,.6);
+    border-left:4px solid #ff9933;
+    }
+    
+    .panel-box h3{
+    margin-bottom:20px;
+    }
+    
+    
+    /* SEARCH */
+    
+    .search-input{
+    width:100%;
+    padding:12px;
+    border-radius:8px;
+    border:none;
+    margin-bottom:20px;
+    background:#222;
+    color:white;
+    }
+    
+    
+    /* VERIFY CARD */
+    
+    .verify-card{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    background:#1f1f1f;
+    padding:20px;
+    border-radius:10px;
+    }
+    
+    
+    /* BUTTONS */
+    
+    .btn-group button{
+    margin-left:10px;
+    }
+    
+    .approve-btn{
+    background:linear-gradient(135deg,#2ecc71,#27ae60);
+    border:none;
+    padding:8px 18px;
+    border-radius:8px;
+    color:white;
+    cursor:pointer;
+    transition:.3s;
+    }
+    
+    .approve-btn:hover{
+    transform:translateY(-3px);
+    box-shadow:0 8px 15px rgba(46,204,113,.5);
+    }
+    
+    .reject-btn{
+    background:linear-gradient(135deg,#e74c3c,#c0392b);
+    border:none;
+    padding:8px 18px;
+    border-radius:8px;
+    color:white;
+    cursor:pointer;
+    transition:.3s;
+    }
+    
+    .reject-btn:hover{
+    transform:translateY(-3px);
+    box-shadow:0 8px 15px rgba(231,76,60,.5);
+    }
+    
+    
+    /* TABLE */
+    
+    table{
+    width:100%;
+    border-collapse:collapse;
+    background:#1a1a1a;
+    border-radius:10px;
+    overflow:hidden;
+    }
+    
+    th{
+    background:#222;
+    padding:14px;
+    text-align:left;
+    color:#ff9933;
+    }
+    
+    td{
+    padding:14px;
+    border-bottom:1px solid #333;
+    }
+    
+    tr:hover{
+    background:#222;
+    }
+    
+    .pending{
+    color:#f1c40f;
+    }
+    
+    .active-status{
+    color:#2ecc71;
+    }
+    
+    
+    /* FRAUD ALERTS */
+    
+    .fraud-list{
+    list-style:none;
+    padding:0;
+    }
+    
+    .fraud-list li{
+    margin:10px 0;
+    padding:12px;
+    background:#1f1f1f;
+    border-left:4px solid #e74c3c;
+    border-radius:6px;
+    }
+    
+    
+    /* TIMELINE */
+    
+    .timeline{
+    list-style:none;
+    padding:0;
+    }
+    
+    .timeline li{
+    margin:10px 0;
+    padding:12px;
+    background:#1f1f1f;
+    border-left:4px solid #3498db;
+    border-radius:6px;
+    }
+    
+    
+    /* FOOTER */
+    
+    footer{
+    text-align:center;
+    padding:20px;
+    background:#111;
+    margin-top:40px;
+    font-size:13px;
+    color:#bbb;
+    }

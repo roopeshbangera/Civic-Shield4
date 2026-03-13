@@ -1,0 +1,246 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Civic Shield Central Dashboard</title>
+
+<link rel="stylesheet" href="../styles/components/central.css">
+
+<link rel="stylesheet"
+href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+<script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+
+</head>
+
+<body>
+
+<header class="topbar">
+
+    <div class="logo">
+
+        <img src="../public/images/C_S_Logo.jpg" class="logoImg">
+        
+        <span>Civic Shield</span>
+        
+        </div>
+
+        <div class="rightSection">
+
+            <div class="bellContainer">
+            <i class="fa-solid fa-bell"></i>
+            <span class="notifCount">1</span>
+            </div>
+            
+            <label class="switch">
+            <input type="checkbox" id="themeToggle">
+            <span class="slider"></span>
+            </label>
+            
+            </div>
+
+</header>
+
+
+<!-- SIDEBAR -->
+
+<div class="sidebar">
+
+<a href="#system"><i class="fa fa-server"></i> System Health</a>
+<a href="#fraud"><i class="fa fa-shield"></i> Fraud Monitoring</a>
+<a href="#schemes"><i class="fa fa-hand-holding-heart"></i> Welfare Schemes</a>
+<a href="#states"><i class="fa fa-chart-column"></i> State Analytics</a>
+<a href="#admins"><i class="fa fa-user"></i> Admin Management</a>
+<a href="#reports"><i class="fa fa-file"></i> Reports</a>
+
+</div>
+
+<br>
+
+
+<section class="main">
+
+<h1>Central Government Control Panel</h1>
+
+<div class="stats">
+
+    <div class="statCard">
+    <i class="fa fa-users"></i>
+    <h3 class="counter" data-target="125000">0</h3>
+    <p>Total Citizens</p>
+    </div>
+    
+    <div class="statCard">
+    <i class="fa fa-shield"></i>
+    <h3 class="counter" data-target="540">0</h3>
+    <p>Fraud Cases</p>
+    </div>
+    
+    <div class="statCard">
+    <i class="fa fa-hand-holding-heart"></i>
+    <h3 class="counter" data-target="85000">0</h3>
+    <p>Welfare Distributed</p>
+    </div>
+    
+    <div class="statCard">
+    <i class="fa fa-vote-yea"></i>
+    <h3 class="counter" data-target="92000">0</h3>
+    <p>Voting Participation</p>
+    </div>
+    
+    <div class="statCard">
+    <i class="fa fa-user-tie"></i>
+    <h3 class="counter" data-target="45">0</h3>
+    <p>Total Admins</p>
+    </div>
+    
+    </div>
+<!-- SYSTEM HEALTH -->
+
+<div class="card" id="system">
+
+<h2>System Health</h2>
+
+<div class="statusGrid">
+
+<div class="status">Database <span class="ok">Connected</span></div>
+<div class="status">Server <span class="ok">Running</span></div>
+<div class="status">API Health <span class="ok">Healthy</span></div>
+<div class="status">System Uptime <span>99.98%</span></div>
+
+</div>
+
+</div>
+
+
+<!-- FRAUD MONITORING -->
+
+<div class="card" id="fraud">
+
+<h2>Fraud Complaints</h2>
+
+<table>
+
+<tr>
+<th>ID</th>
+<th>Region</th>
+<th>Status</th>
+<th>Action</th>
+</tr>
+
+<tr>
+<td>FR102</td>
+<td>Karnataka</td>
+<td class="pending">Pending</td>
+<td><button onclick="resolveFraud(this)">Resolve</button></td>
+</tr>
+
+<tr>
+<td>FR221</td>
+<td>Delhi</td>
+<td class="invest">Investigating</td>
+<td><button onclick="resolveFraud(this)">Resolve</button></td>
+</tr>
+
+</table>
+
+</div>
+
+
+<!-- SCHEME MANAGEMENT -->
+
+<div class="card" id="schemes">
+
+<h2>Government Schemes</h2>
+
+<button class="addBtn" onclick="addScheme()">Add Scheme</button>
+
+<table id="schemeTable">
+
+<tr>
+<th>Scheme</th>
+<th>Status</th>
+<th>Beneficiaries</th>
+<th>Action</th>
+</tr>
+
+<tr>
+<td>Farmer Support</td>
+<td class="active">Active</td>
+<td>45000</td>
+<td><button onclick="toggleScheme(this)">Deactivate</button></td>
+</tr>
+
+</table>
+
+</div>
+
+
+<!-- STATE ANALYTICS -->
+
+<div class="card" id="states">
+
+<h2>State Analytics</h2>
+
+<canvas id="chart"></canvas>
+
+</div>
+
+
+<!-- ADMIN MANAGEMENT -->
+
+<div class="card" id="admins">
+
+<h2>Admin Management</h2>
+
+<button class="addBtn" onclick="addAdmin()">Add Admin</button>
+
+<table id="adminTable">
+
+<tr>
+<th>Name</th>
+<th>State</th>
+<th>Status</th>
+<th>Last Login</th>
+<th>Action</th>
+</tr>
+
+<tr>
+<td>Rajesh</td>
+<td>Karnataka</td>
+<td class="active">Active</td>
+<td>Today</td>
+<td><button onclick="suspendAdmin(this)">Suspend</button></td>
+</tr>
+
+</table>
+
+</div>
+
+
+<!-- REPORTS -->
+
+<div class="card" id="reports">
+
+<h2>Reports</h2>
+
+<ul class="reportList">
+
+<li>Welfare Distribution Report</li>
+<li>Fraud Report</li>
+<li>Voting Statistics</li>
+<li>Citizen Registration Report</li>
+
+</ul>
+
+</div>
+
+</section>
+
+<script src="../scripts/pages/central.js"></script>
+
+</body>
+</html>
